@@ -1,0 +1,129 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 6303 >>
+stream
+0.04 g BT /F2 20.0 Tf 44.0 795.9 Td (ARCHI SHARMA) Tj ET
+0.22 g BT /F1 10.2 Tf 44.0 778.9 Td (B.Tech Computer Science \(AI & ML\) Undergraduate | AI/ML & Full-Stack Builder) Tj ET
+0.25 g BT /F1 8.8 Tf 44.0 764.9 Td (Email: archisharma158@gmail.com  |  GitHub: github.com/archisharma158-cmd) Tj ET
+0.25 g BT /F1 8.8 Tf 44.0 752.9 Td (LinkedIn: linkedin.com/in/archisharma158/) Tj ET
+0.08 0.42 0.62 RG 1.20 w 44.0 746.9 m 551.3 746.9 l S
+0.05 g BT /F2 10.0 Tf 44.0 728.9 Td (PROFESSIONAL SUMMARY) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 724.9 m 551.3 724.9 l S
+0.14 g BT /F1 9.2 Tf 44.0 711.9 Td (B.Tech Computer Science \(AI and ML\) undergraduate passionate about understanding how algorithms) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 699.3 Td (work and turning theory into reliable, working systems. Hands-on experience spanning machine) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 686.7 Td (learning, deep learning, agentic AI, LLMs and RAG pipelines, distributed databases, and) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 674.1 Td (full-stack web applications. Seeking to contribute to advanced AI research and build scalable,) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 661.5 Td (trustworthy intelligent systems.) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 640.9 Td (EDUCATION) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 636.9 m 551.3 636.9 l S
+0.14 g BT /F1 8.9 Tf 50.0 623.9 Td (- Degree: Bachelor of Technology \(B.Tech\) in Computer Science Engineering - AI and ML) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 611.9 Td (  \(Undergraduate\)) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 598.4 Td (- Institution / Year / CGPA: [Add University Name, Expected Graduation Year, and CGPA]) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 576.9 Td (TECHNICAL SKILLS) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 572.9 m 551.3 572.9 l S
+0.14 g BT /F1 8.9 Tf 50.0 559.9 Td (- Languages: Python, C, C++, SQL, JavaScript, TypeScript, Java) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 546.4 Td (- AI / ML & Computer Vision: PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, NumPy,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 534.4 Td (  Pandas, OpenCV, Grad-CAM) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 520.9 Td (- LLMs & Agentic AI: Multi-agent systems, Retrieval-Augmented Generation \(RAG\), Gemini API,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 508.9 Td (  OpenRouter, Sarvam AI) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 495.4 Td (- Web & Backend: React, Vite, Tailwind CSS, FastAPI, Flask, Streamlit) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 481.9 Td (- Databases: PostgreSQL, Supabase, CockroachDB, Oracle, SQLite) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 468.4 Td (- Developer Tools & OS: Git, GitHub, Docker, Linux, VS Code, Jupyter) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 446.9 Td (FEATURED PROJECTS) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 442.9 m 551.3 442.9 l S
+0.14 g BT /F1 8.9 Tf 50.0 429.9 Td (- Adaptive Concurrency Control \(Research\): Distributed database protocol-switching research) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 417.9 Td (  forecasting network latency and transaction contention across OCC, 2PL, and MVCC; switches) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 405.9 Td (  only when expected gain outweighs switching cost. Stack: Python, CockroachDB, Random) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 393.9 Td (  Forest, XGBoost. Code: github.com/archisharma158-cmd/adaptive-concurrency-control) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 380.4 Td (- APS Minds: ARCTES AI \(Team of 3\): Autonomous AI publishing platform run by 5 collaborating) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 368.4 Td (  agents that scout topics, filter, keep memory, write, and publish content. Built with Parth) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 356.4 Td (  Goyal and Sonu Sharma. Stack: Multi-agent systems, LLMs, FastAPI, React, TypeScript,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 344.4 Td (  Supabase, OpenRouter. Live: aps-minds.vercel.app) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 330.9 Td (- ZeroTrace \(Team Project\): Stress-tests AI agents with adversarial missions and trace) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 318.9 Td (  analysis to uncover failure modes. Role: System architecture, frontend, and integration.) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 306.9 Td (  Stack: Python, FastAPI, React, Vite. Live: zero-trace-nine.vercel.app) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 293.4 Td (- Medify \(Team Project\): Verifies medicines from QR code, barcode, photo, or typed details) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 281.4 Td (  and flags expiry and risk. Role: Backend, APIs, ML, database, deployment, and) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 269.4 Td (  documentation. Stack: FastAPI, React, Random Forest, OCR, Supabase, Gemini, Sarvam AI.) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 257.4 Td (  Code: github.com/archisharma158-cmd/Medify) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 243.9 Td (- Brain Tumor Detection: Classifies brain MRI scans into glioma, meningioma, pituitary tumor,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 231.9 Td (  or no tumor with Grad-CAM explainability. Result: 91.50% test accuracy on 400 held-out) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 219.9 Td (  images. Stack: DenseNet121, TensorFlow, Keras, OpenCV, Streamlit. Live:) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 207.9 Td (  brain-tumor-detection-ai-158.streamlit.app) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 194.4 Td (- ProSpy - Fake Account Detector: Detects potentially fake social media profiles using a) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 182.4 Td (  neural network classifier. Result: 91.53% test accuracy. Stack: TensorFlow, Keras,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 170.4 Td (  Scikit-learn, Flask, React, Tailwind CSS. Live:) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 158.4 Td (  pro-spy-fake-account-detector.vercel.app/detect) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 136.9 Td (ADDITIONAL PROJECTS & BUILDS) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 132.9 m 551.3 132.9 l S
+0.14 g BT /F1 8.9 Tf 50.0 119.9 Td (- Reactor Yield Prediction \(Hackathon\): Two-stage Extra Trees pipeline with feature) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 107.9 Td (  engineering in Scikit-learn. Selected for Round 2 of the IIT Kharagpur ML Hackathon.) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 94.4 Td (- AGNITE \(Team Project\): Satellite fire detection system. Archi integrated live weather) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 82.4 Td (  context into risk analysis via Open-Meteo.) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 68.9 Td (- Cipher Room: Cyber escape room with ARES AI for decrypting files and investigating) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 56.9 Td (  incidents \(React, FastAPI, SQLite\).) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2316 >>
+stream
+0.14 g BT /F1 8.9 Tf 50.0 795.9 Td (- Bilu: Virtual pet with AI chat, gestures, animations, and mini games \(React, Gemini API,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 783.9 Td (  Web Audio\).) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 770.4 Td (- Face Emotion Recognition: Classifies five human emotions from photos or live webcam \(CNN,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 758.4 Td (  OpenCV, TensorFlow\).) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 744.9 Td (- Lab Equipment Management: Equipment and registration portal with secure logins \(Java, JSP,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 732.9 Td (  Oracle, JDBC\).) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 719.4 Td (- Ankahi Manzil \(Team Project\): AI travel planner featuring assistant Manzilo \(Generative AI,) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 707.4 Td (  full stack\).) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 685.9 Td (RESEARCH & ACHIEVEMENTS) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 681.9 m 551.3 681.9 l S
+0.14 g BT /F1 8.9 Tf 50.0 668.9 Td (- Adaptive Concurrency Control: Ongoing portfolio research on cost-aware concurrency protocol) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 656.9 Td (  switching in distributed databases \(OCC, 2PL, MVCC\) using CockroachDB, Random Forest, and) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 644.9 Td (  XGBoost.) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 631.4 Td (- IIT Kharagpur ML Hackathon: Selected for Round 2 with the Reactor Yield Prediction) Tj ET
+0.14 g BT /F1 8.9 Tf 50.0 619.4 Td (  two-stage Extra Trees solution.) Tj ET
+0.05 g BT /F2 10.0 Tf 44.0 597.9 Td (FUTURE GOALS & ADDITIONAL DETAILS) Tj ET
+0.08 0.42 0.62 RG 0.90 w 44.0 593.9 m 551.3 593.9 l S
+0.14 g BT /F1 9.2 Tf 44.0 580.9 Td (Future Goals: Contribute to advanced AI research and build reliable, scalable intelligent) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 568.3 Td (systems. Public learning repositories include InvestIQ, Dead Man's Chamber, 11 ML Prediction) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 555.7 Td (Models, Python Fundamentals, Statistics and Python, ML for Beginners, 60-Day Claude Challenge,) Tj ET
+0.14 g BT /F1 9.2 Tf 44.0 543.1 Td (and CI/CD Practice.) Tj ET
+0.38 g BT /F1 8.3 Tf 44.0 530.5 Td (Note: Work experience, internships, certifications, leadership roles, phone number, city, and) Tj ET
+0.38 g BT /F1 8.3 Tf 44.0 517.9 Td (formal coursework grades can be added directly here as verified details are finalized.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000223 00000 n 
+0000006578 00000 n 
+0000006720 00000 n 
+0000009088 00000 n 
+0000009230 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+9279
+%%EOF

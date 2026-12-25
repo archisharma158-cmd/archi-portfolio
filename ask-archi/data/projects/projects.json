@@ -1,0 +1,258 @@
+[
+  {
+    "id": "adaptive-concurrency-control",
+    "name": "Adaptive Concurrency Control",
+    "tier": "featured",
+    "category": "research",
+    "summary": "Research on when a distributed database should dynamically switch its concurrency control protocol. Forecasts network latency and transaction contention and switches only when the expected gain outweighs the switching cost.",
+    "role_type": "individual",
+    "individual_contribution": "Listed as Archi's research project exploring forecasting-based protocol switching across OCC, 2PL, and MVCC in distributed databases.",
+    "team_info": "No team members listed in the verified portfolio.",
+    "technologies": ["Python", "CockroachDB", "Random Forest", "XGBoost", "OCC", "2PL", "MVCC"],
+    "metrics": [],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/adaptive-concurrency-control"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "aps-minds",
+    "name": "APS Minds: ARCTES AI",
+    "tier": "featured",
+    "category": "project",
+    "summary": "An autonomous AI publishing platform operated by five collaborating agents that scout topics, filter them, maintain memory, write, and publish content.",
+    "role_type": "team",
+    "individual_contribution": "Built as part of a team of three. Specific per-member task split is not yet documented in the verified portfolio.",
+    "team_info": "Team of 3 — built with Parth Goyal and Sonu Sharma.",
+    "technologies": ["Multi-agent systems", "LLMs", "FastAPI", "React", "TypeScript", "Supabase", "OpenRouter"],
+    "metrics": ["5 autonomous agents"],
+    "links": {
+      "live": "https://aps-minds.vercel.app/",
+      "code": "https://github.com/archisharma158-cmd/APS-Minds"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "zerotrace",
+    "name": "ZeroTrace",
+    "tier": "featured",
+    "category": "project",
+    "summary": "Stress-tests AI agents using adversarial missions and trace analysis to discover how and why agents fail.",
+    "role_type": "team",
+    "individual_contribution": "Archi worked on system architecture, frontend development, and integration.",
+    "team_info": "Team project (other member names not listed in portfolio).",
+    "technologies": ["Agent evaluation", "Python", "FastAPI", "React", "Vite"],
+    "metrics": [],
+    "links": {
+      "live": "https://zero-trace-nine.vercel.app/",
+      "code": "https://github.com/archisharma158-cmd/ZeroTrace"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "medify",
+    "name": "Medify",
+    "tier": "featured",
+    "category": "project",
+    "summary": "Verifies medicines from a QR code, barcode, photo, or typed details, flagging expiry and safety risk.",
+    "role_type": "team",
+    "individual_contribution": "Archi worked on the backend, APIs, machine learning, database, deployment, and documentation.",
+    "team_info": "Team project (other member names not listed in portfolio).",
+    "technologies": ["FastAPI", "React", "Random Forest", "OCR", "Supabase", "Gemini", "Sarvam AI"],
+    "metrics": [],
+    "links": {
+      "live": "https://med-verify-8yp3qwtd1-pro-spy.vercel.app/",
+      "code": "https://github.com/archisharma158-cmd/Medify",
+      "architecture": "https://archisharma158-cmd.github.io/Medify/"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "brain-tumor-detection",
+    "name": "Brain Tumor Detection",
+    "tier": "featured",
+    "category": "project",
+    "summary": "Classifies brain MRI scans into four categories: glioma, meningioma, pituitary tumor, or no tumor. Uses Grad-CAM to visually highlight regions the model attended to.",
+    "role_type": "individual",
+    "individual_contribution": "Individual ML & explainability build listed on Archi's portfolio.",
+    "team_info": "No team members listed.",
+    "technologies": ["DenseNet121", "TensorFlow", "Keras", "OpenCV", "Streamlit", "Grad-CAM"],
+    "metrics": ["91.50% test accuracy on 400 held-out images"],
+    "links": {
+      "live": "https://brain-tumor-detection-ai-158.streamlit.app/",
+      "code": "https://github.com/archisharma158-cmd/Brain-Tumor-Detection-DenseNet"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "prospy",
+    "name": "ProSpy",
+    "tier": "featured",
+    "category": "project",
+    "summary": "Detects potentially fake social media profiles using a neural network classifier.",
+    "role_type": "individual",
+    "individual_contribution": "Individual ML and full-stack project listed on Archi's portfolio.",
+    "team_info": "No team members listed.",
+    "technologies": ["TensorFlow", "Keras", "Scikit-learn", "Flask", "React", "Tailwind CSS"],
+    "metrics": ["91.53% test accuracy"],
+    "links": {
+      "live": "https://pro-spy-fake-account-detector.vercel.app/detect",
+      "code": "https://github.com/archisharma158-cmd/ProSpy_Fake_Account_Detector",
+      "post": "https://www.linkedin.com/posts/archi-sharma-05a3a2371_machinelearning-artificialintelligence-activity-7485951986652192770-IGtb"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "agnite",
+    "name": "AGNITE",
+    "tier": "more",
+    "category": "project",
+    "summary": "Satellite fire detection system built as a team, enriched with live weather context for risk analysis.",
+    "role_type": "team",
+    "individual_contribution": "Archi integrated live weather context into the fire risk analysis using Open-Meteo.",
+    "team_info": "Team project hosted under goyalparth61-netizen/Agnite.",
+    "technologies": ["AI", "Open-Meteo", "Satellite imagery"],
+    "metrics": [],
+    "links": {
+      "code": "https://github.com/goyalparth61-netizen/Agnite"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "reactor-yield-prediction",
+    "name": "Reactor Yield Prediction",
+    "tier": "more",
+    "category": "project",
+    "summary": "Two-stage Extra Trees pipeline created for the IIT Kharagpur Machine Learning Hackathon. Selected for Round 2.",
+    "role_type": "team",
+    "individual_contribution": "Listed as Archi's hackathon repository; individual task breakdown within the team (shadowlords) is not specified in the portfolio.",
+    "team_info": "Team name inferred from repository slug: shadowlords (exact member list unavailable).",
+    "technologies": ["Scikit-learn", "Extra Trees", "Feature Engineering", "Python"],
+    "metrics": ["Selected for Round 2 of IIT Kharagpur ML Hackathon"],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/reactor-yield-prediction-shadowlords"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "cipher-room",
+    "name": "Cipher Room",
+    "tier": "more",
+    "category": "project",
+    "summary": "A cyber escape room where users decrypt files and investigate incidents alongside an AI guide named ARES AI.",
+    "role_type": "individual",
+    "individual_contribution": "Listed on Archi's portfolio with no team members specified.",
+    "team_info": "No team members listed.",
+    "technologies": ["React", "FastAPI", "SQLite"],
+    "metrics": [],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/Cipher-Room_v2"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "bilu",
+    "name": "Bilu",
+    "tier": "more",
+    "category": "project",
+    "summary": "A virtual pet featuring AI chat, gestures, animations, and mini games.",
+    "role_type": "individual",
+    "individual_contribution": "Listed on Archi's portfolio with no team members specified.",
+    "team_info": "No team members listed.",
+    "technologies": ["React", "Gemini API", "Web Audio"],
+    "metrics": [],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/Bilu_v2.0"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "face-emotion-recognition",
+    "name": "Face Emotion Recognition",
+    "tier": "more",
+    "category": "project",
+    "summary": "Classifies five human emotions from static photos or a live webcam feed.",
+    "role_type": "individual",
+    "individual_contribution": "Listed on Archi's portfolio with no team members specified.",
+    "team_info": "No team members listed.",
+    "technologies": ["CNN", "OpenCV", "TensorFlow"],
+    "metrics": ["5 emotion classes"],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/Face-Emotion-Recognition-System"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "lab-equipment-management",
+    "name": "Lab Equipment Management",
+    "tier": "more",
+    "category": "project",
+    "summary": "Manages laboratory equipment inventory and user registrations with secure login flows.",
+    "role_type": "individual",
+    "individual_contribution": "Listed on Archi's portfolio with no team members specified.",
+    "team_info": "No team members listed.",
+    "technologies": ["Java", "JSP", "Oracle", "JDBC"],
+    "metrics": [],
+    "links": {
+      "code": "https://github.com/archisharma158-cmd/Laboratory-Equipment-Management-System"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "ankahi-manzil",
+    "name": "Ankahi Manzil",
+    "tier": "more",
+    "category": "project",
+    "summary": "A team-built AI travel planner featuring an assistant named Manzilo.",
+    "role_type": "team",
+    "individual_contribution": "Team-built project. Specific individual role split is not documented in the verified portfolio.",
+    "team_info": "Team project (member list not provided in portfolio).",
+    "technologies": ["Generative AI", "Full stack"],
+    "metrics": [],
+    "links": {
+      "live": "https://lnkd.in/gqEcwPXw",
+      "code": "https://lnkd.in/gYRgqHdC",
+      "demo": "https://lnkd.in/gm8KMfaK"
+    },
+    "source": "portfolio:projects",
+    "date": "2026"
+  },
+  {
+    "id": "experiments-and-learning",
+    "name": "Experiments and Learning Repositories",
+    "tier": "experiment",
+    "category": "learning",
+    "summary": "Public repositories covering applied experiments, ML fundamentals, statistics, Claude challenge, and CI/CD practice.",
+    "role_type": "individual",
+    "individual_contribution": "Self-study and practice repositories on Archi's GitHub.",
+    "team_info": "Individual learning repos.",
+    "technologies": ["Python", "Statistics", "Machine Learning", "CI/CD", "Claude"],
+    "metrics": ["10 public experiment/learning repos"],
+    "links": {
+      "investiq": "https://github.com/archisharma158-cmd/InvestIQ",
+      "dead_mans_chamber": "https://github.com/archisharma158-cmd/dead-mans-chamber",
+      "ml_prediction_models": "https://github.com/archisharma158-cmd/ML-Prediction-Models",
+      "python_fundamentals": "https://github.com/archisharma158-cmd/Python-Fundamentals",
+      "statistics_and_python": "https://github.com/archisharma158-cmd/Statistics-and-Python",
+      "ml_for_beginners": "https://github.com/archisharma158-cmd/ML-For-Beginners",
+      "ml_ai_resources": "https://github.com/archisharma158-cmd/ML-AI-Learning-Resources",
+      "ml_teach_by_doing": "https://github.com/archisharma158-cmd/Machine-Learning-Teach-by-Doing",
+      "claude_challenge": "https://github.com/archisharma158-cmd/60-day-claude-challenge",
+      "cicd_practice": "https://github.com/archisharma158-cmd/cicd-practice"
+    },
+    "source": "portfolio:experiments",
+    "date": "2026"
+  }
+]

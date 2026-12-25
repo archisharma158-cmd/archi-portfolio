@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - .env
+    environment:
+      - ALLOWED_ORIGINS=null,http://localhost:3000,http://127.0.0.1:3000,http://localhost:5500,http://127.0.0.1:5500,http://localhost:8080,http://127.0.0.1:8080,https://archisharma158-cmd.github.io
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ask-archi-storage:/app/backend/storage
+    restart: unless-stopped
+
+volumes:
+  ask-archi-storage:
